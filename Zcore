@@ -4369,7 +4369,7 @@ do
 				end
 			else
 				MMon = { "Shanda", "Royal Squad", "Royal Soldier", "Wysper", "Thunder God" }
-				MPos = CFrame.new(-4698, 845, -1912)
+				MPos = CFrame.new(-5847.14551, 5475.27344, 1747.53955)
 				SP = "Default"
 				shouldRequestEntrance(Vector3.new(-4607.82275, 872.54248, -1667.55688), 10000)
 			end
